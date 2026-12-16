@@ -1,3 +1,5 @@
+**Note:** stprov is end of life starting January 2027.
+
 # System documentation for stprov
 
 This document describes a tool for provisioning host-specific configuration to a

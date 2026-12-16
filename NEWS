@@ -1,5 +1,10 @@
 NEWS for stprov v0.6.x
 
+    Please note that stprov is end of life starting January 2027.  In other
+    words, this is the project's final component release of stprov.  Read more
+    about this in the System Transaprency project's roadmap for the end of 2026:
+    https://git.glasklar.is/system-transparency/project/documentation/-/blob/main/archive/2026-10-12-roadmap.md
+
     New features:
 
     * Allow "m" as a replacement character for the "/" in CIDR notation.  This is
