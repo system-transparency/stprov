@@ -17,7 +17,7 @@ The local and remote commands accept the subcommand "help".
 
 ## VERSION
 
-This manual describes stprov v0.5.4.
+This manual describes stprov v0.6.2.
 
 ## DESCRIPTION
 

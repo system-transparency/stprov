@@ -34,7 +34,7 @@ The stprov CI contains examples of how to build [provisioning OS
 packages](./integration/ci-images.yml) and [separate
 ISOs](./integration/supermicro-x11scl.sh) that use u-root's shell environment.
 
-[provisioning mode]: https://git.glasklar.is/system-transparency/core/stboot/-/blob/v0.6.2/docs/stboot-system.md?ref_type=tags#host-configuration
+[provisioning mode]: https://git.glasklar.is/system-transparency/core/stboot/-/blob/v0.7.1/docs/stboot-system.md?ref_type=tags#host-configuration
 
 ## Development
 

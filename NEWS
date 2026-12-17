@@ -1,4 +1,4 @@
-NEWS for stprov v0.6.x
+NEWS for stprov v0.6.2
 
     Please note that stprov is end of life starting January 2027.  In other
     words, this is the project's final component release of stprov.  Read more
@@ -17,6 +17,21 @@ NEWS for stprov v0.6.x
     Incompatible changes:
 
     * This version requires go version 1.27 or later when building.
+
+    This release has been tested to work with:
+
+    * stboot's provision mode, pre-release tag v0.7.1, except for
+      testing of bonding and dhcp on real hardware; the relevant code
+      has had no changes.
+      https://git.glasklar.is/system-transparency/core/stboot/-/tree/v0.7.1
+    * ISO building using stmgr, pre-release tag v0.7.1.
+      https://git.glasklar.is/system-transparency/core/stmgr/-/tree/v0.7.1
+
+    This release implements the specifications at:
+
+    * https://git.glasklar.is/system-transparency/core/stprov/-/blob/v0.6.2/docs/stprov-system.md
+    * https://git.glasklar.is/system-transparency/core/stprov/-/blob/v0.6.2/docs/stprov-manual.md#files-and-directories
+    * https://git.glasklar.is/system-transparency/project/docs/-/tree/v0.5.4/content/docs/reference
 
 NEWS for stprov v0.5.4
 
