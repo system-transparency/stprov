@@ -1,3 +1,5 @@
+**Note:** stprov is end of life starting January 2027.
+
 # Testing of stprov
 
 This file documents how stprov is tested:

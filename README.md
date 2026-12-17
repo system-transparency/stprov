@@ -1,3 +1,5 @@
+**Note:** stprov is end of life starting January 2027.
+
 # System Transparency provisioning tool
 
 This repository provides `stprov`, a System Transparency provisioning tool that

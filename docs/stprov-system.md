@@ -1,3 +1,5 @@
+**Note:** stprov is end of life starting January 2027.
+
 # System documentation for stprov
 
 This document describes a tool for provisioning host-specific configuration to a
@@ -100,9 +102,9 @@ the Secure Boot key hierarchy, and that provisioning only works in Setup Mode.
 
 All configuration is written to EFI NVRAM, see the [EFI variables reference][].
 
-[Host configuration]: https://git.glasklar.is/system-transparency/project/docs/-/blob/v0.5.2/content/docs/reference/host_configuration.md
-[HOW-TO guides]: https://git.glasklar.is/system-transparency/project/docs/-/blob/v0.5.2/content/docs/how-to/secure-boot
-[EFI variables reference]: https://git.glasklar.is/system-transparency/project/docs/-/blob/v0.5.2/content/docs/reference/efi-variables.md
+[Host configuration]: https://git.glasklar.is/system-transparency/project/docs/-/blob/v0.5.4/content/docs/reference/host_configuration.md
+[HOW-TO guides]: https://git.glasklar.is/system-transparency/project/docs/-/blob/v0.5.4/content/docs/how-to/secure-boot
+[EFI variables reference]: https://git.glasklar.is/system-transparency/project/docs/-/blob/v0.5.4/content/docs/reference/efi-variables.md
 
 ## Provisioning flow
 

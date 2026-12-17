@@ -1,3 +1,5 @@
+**Note:** stprov is end of life starting January 2027.
+
 # Releases of stprov
 
 ## What is being released?

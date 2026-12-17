@@ -12,7 +12,7 @@ stages:
 
 go_test:
   stage: unit_test
-  image: golang:1.25
+  image: golang:1.27
   script:
     - go build ./...
     - go test -v -race ./...
